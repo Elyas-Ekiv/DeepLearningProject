@@ -1,0 +1,5 @@
+# If you force-add weights, track them with Git LFS (default: gitignored).
+#   git lfs track "*.keras"
+#   git add -f models/*.keras
+*.keras filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text

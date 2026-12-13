@@ -1,0 +1,15 @@
+# App (Gradio demo / Dokploy)
+tensorflow>=2.16,<2.19
+gradio>=5.0
+numpy>=1.26
+pillow>=10.0
+
+# Notebook / training / evaluation
+scikit-learn>=1.4
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+
+# Optional: download Hugging Face mirror of the Kaggle dataset
+# datasets>=2.18
+# huggingface_hub>=0.22

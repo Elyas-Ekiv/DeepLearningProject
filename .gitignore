@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+
+# Local dataset (keep pointer README only)
+data/**
+!data/README.md
+
+# Training scratch (weights + raw logs); keep results/ for report plots you choose to commit
+outputs/
+
+# Large model weights — use Git LFS or scripts/download_models.sh
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.pb
+saved_model/
+models/**
+!models/README.md
+!models/.gitkeep
+!models/class_names.json
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs / archives
+*.log
+logs/
+*.zip
